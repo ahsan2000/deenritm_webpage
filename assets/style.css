@@ -680,3 +680,5 @@ details.faq .a ol { padding-left: 20px; }
 @media (hover: none) { .tile:hover, .btn:hover, .gallery figure:hover { transform: none; } }
 /* Off-screen sections stop animating, to save battery. */
 .paused *, .paused *::before, .paused *::after { animation-play-state: paused !important; }
+
+.lime .methods span { background: rgba(27,35,51,.08); color: var(--ink); border-color: rgba(27,35,51,.18); }
