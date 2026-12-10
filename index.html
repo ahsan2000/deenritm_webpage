@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Deenritm: Your day, in rhythm with your deen</title>
-  <meta name="description" content="Deenritm is a salah-centred day planner for Android. Prayer times calculated on your phone, reminders before every salah, clash warnings for your tasks and meetings, a Quran reader, Qibla, tasbih and a rakah counter. No accounts, no ads, no tracking.">
+  <meta name="description" content="Deenritm is a salah-centred day planner for Android. Prayer times calculated on your phone, reminders before every salah, tasks that fit around it, a Quran reader, hadith, daily duas, Qibla and a rakah counter. No accounts, no ads, no tracking.">
   <meta name="theme-color" content="#1F2839">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="icon" href="assets/img/icon-192.png" sizes="192x192">
@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="assets/style.css">
   <script>document.documentElement.classList.replace("no-js","js")</script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"MobileApplication","name":"Deenritm","operatingSystem":"Android 8.0+","applicationCategory":"LifestyleApplication","softwareVersion":"0.6.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ahsan Nawaz","url":"https://ahsan2000.github.io/portfolio/"}}
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Deenritm","operatingSystem":"Android 8.0+","applicationCategory":"LifestyleApplication","softwareVersion":"0.7.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ahsan Nawaz","url":"https://ahsan2000.github.io/portfolio/"}}
   </script>
 </head>
 <body>
@@ -37,7 +37,7 @@
       <a href="#screens">Screens</a>
       <a href="#privacy">Privacy</a>
       <a href="#faq">Help</a>
-      <a class="nav-cta" href="#download">Get the app</a>
+      <a class="nav-cta" href="#download">Early access</a>
     </nav>
   </div>
 </header>
@@ -51,15 +51,15 @@
         <div class="app-icon" aria-hidden="true">
           <svg viewBox="0 0 108 108"><rect width="108" height="108" fill="#232D3F"/><path class="crescent" fill="#C8EE9C" fill-rule="evenodd" d="M68.6,32.5 A26,26 0 1,0 68.6,75.5 A22,22 0 1,1 68.6,32.5 Z"/><rect class="bar" fill="#C8EE9C" x="47.8" y="49" width="4.4" height="10" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="54.8" y="45" width="4.4" height="18" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="61.8" y="40" width="4.4" height="28" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="68.8" y="45" width="4.4" height="18" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="75.8" y="49" width="4.4" height="10" rx="2.2"/></svg>
         </div>
-        <div class="pill"><b>New</b> v0.6 adds Quran search &amp; a new look</div>
+        <div class="pill"><b>New</b> v0.7: hadith, duas &amp; sharing</div>
         <h1>Your day, <span class="hl">in rhythm</span> with your deen.</h1>
-        <p class="lead">Deenritm is the day planner built around the five daily prayers. It knows when every salah is, reminds you before it starts, and moves your tasks and meetings out of its way.</p>
+        <p class="lead">Deenritm is the day planner built around the five daily prayers. It knows when every salah is, reminds you before it starts, fits your tasks around it, and warns you when a meeting clashes.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#download">
+          <a class="btn btn-primary" href="https://play.google.com/apps/testing/app.deenritm" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.2 2.4a1.4 1.4 0 0 0-.7 1.2v16.8c0 .5.3 1 .7 1.2l9.5-9.6-9.5-9.6zm10.9 8.2 2.7-2.7L6.4 1.5l8.7 9.1zm0 2.8-8.7 9.1 11.4-6.4-2.7-2.7zm5.9-2.6-2.4-1.4-2.9 2.6 2.9 2.6 2.4-1.4c.8-.5.8-1.9 0-2.4z"/></svg>
-            <span class="lines"><small>COMING SOON ON</small>Google Play</span>
+            <span class="lines"><small>JOIN THE TESTERS ON GOOGLE PLAY</small>Get early access</span>
           </a>
-          <a class="btn btn-ghost" href="#rhythm">See how it works</a>
+          <a class="btn btn-ghost" href="#day">See a day with it</a>
         </div>
         <ul class="trust">
           <li>Free, no ads</li>
@@ -75,20 +75,20 @@
         <div class="glow"></div>
         <div class="tilt" id="tilt">
           <div class="device">
-            <div class="screen"><img src="assets/img/1-home.webp" width="600" height="1207" alt=""></div>
+            <div class="screen"><img src="assets/img/1-home.webp" width="600" height="1222" fetchpriority="high" alt=""></div>
           </div>
         </div>
         <div class="chip c1">
           <span class="ic" style="background:var(--lime)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
-          <span><b>Asr in 1h 7m</b><small>Reminder at 3:57 PM</small></span>
+          <span><b>Asr in 3h 40m</b><small>Reminder at 3:58 PM</small></span>
         </div>
         <div class="chip c2">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
-          <span><b>Meeting overlaps Asr</b><span class="move">Suggested: 4:27 PM</span></span>
+          <span><b>Study overlaps Asr</b><span class="move">Moved to 4:28 PM</span></span>
         </div>
         <div class="chip c3">
           <span class="ic" style="background:var(--lavender)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-          <span><b>5 / 5 prayed</b><small>12-day streak</small></span>
+          <span><b>Fajr prayed</b><small>12-day streak</small></span>
         </div>
       </div>
     </div>
@@ -97,8 +97,8 @@
   <!-- ========== MARQUEE ========== -->
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span>Prayer times offline</span><span>Clash detection</span><span>Salah reminders</span><span>Quran reader &amp; search</span><span>Qibla compass</span><span>Tasbih counter</span><span>Rakah counter</span><span>Calendar sync</span><span>Home-screen widgets</span><span>Ramadan mode</span><span>Sunni &amp; Shia modes</span><span>Light &amp; dark themes</span>
-      <span>Prayer times offline</span><span>Clash detection</span><span>Salah reminders</span><span>Quran reader &amp; search</span><span>Qibla compass</span><span>Tasbih counter</span><span>Rakah counter</span><span>Calendar sync</span><span>Home-screen widgets</span><span>Ramadan mode</span><span>Sunni &amp; Shia modes</span><span>Light &amp; dark themes</span>
+      <span>Prayer times offline</span><span>Tasks that fit around salah</span><span>Salah reminders</span><span>Quran reader &amp; search</span><span>Bukhari &amp; Muslim offline</span><span>Morning &amp; evening duas</span><span>Share as a picture</span><span>Qibla compass</span><span>Tasbih counter</span><span>Rakah counter</span><span>Calendar sync</span><span>Home-screen widgets</span><span>Ramadan mode</span><span>Sunni &amp; Shia modes</span><span>Light &amp; dark themes</span>
+      <span>Prayer times offline</span><span>Tasks that fit around salah</span><span>Salah reminders</span><span>Quran reader &amp; search</span><span>Bukhari &amp; Muslim offline</span><span>Morning &amp; evening duas</span><span>Share as a picture</span><span>Qibla compass</span><span>Tasbih counter</span><span>Rakah counter</span><span>Calendar sync</span><span>Home-screen widgets</span><span>Ramadan mode</span><span>Sunni &amp; Shia modes</span><span>Light &amp; dark themes</span>
     </div>
   </div>
 
@@ -108,16 +108,16 @@
       <div class="center reveal">
         <span class="kicker">How it works</span>
         <h2 class="section-title">One timeline for your day and your salah</h2>
-        <p class="section-sub">Your tasks, your calendar meetings and the five prayers share one timeline. When something overlaps a salah, Deenritm catches it and suggests the next free slot.</p>
+        <p class="section-sub">Your tasks, your calendar meetings and the five prayers share one timeline. When a task overlaps a salah, Deenritm moves it just before or after. When a meeting does, it warns you.</p>
       </div>
 
       <div class="day-card reveal">
         <div class="day-head">
-          <h3>Wednesday · Karachi</h3>
-          <div class="legend"><span><i style="background:var(--lime)"></i>Salah</span><span><i style="background:var(--cyan)"></i>Tasks</span><span><i style="background:var(--peach)"></i>Meetings</span></div>
+          <h3>Thursday · Karachi</h3>
+          <div class="legend"><span><i style="background:var(--lime)"></i>Salah</span><span><i style="background:var(--cyan)"></i>Tasks</span><span><i style="background:var(--peach)"></i>Moved for salah</span></div>
         </div>
         <div class="day-scroll">
-          <div class="day" role="img" aria-label="A sample day: a 4 PM meeting overlaps Asr, and Deenritm suggests starting it at 4:27 PM instead">
+          <div class="day" role="img" aria-label="A sample day: a 4 PM study session overlaps Asr, and Deenritm moves it to 4:28 PM">
             <div class="axis"></div>
             <span class="hour" style="left:10.5%">6 AM</span>
             <span class="hour" style="left:26.3%">9 AM</span>
@@ -129,18 +129,82 @@
             <div class="task t-sand" style="left:12.3%;width:6.6%"><b>Quran</b>6:20</div>
             <div class="task t-cyan" style="left:26.3%;width:13.2%"><b>Deep work</b>9:00 – 11:30</div>
             <div class="task t-lav" style="left:47.4%;width:5.5%"><b>Lunch</b>1:00</div>
-            <div class="task meeting" style="left:63.16%;width:5.3%"><b>Meeting</b>4:00<span class="clash">!</span><span class="ok">✓</span></div>
+            <div class="task meeting" style="left:63.16%;width:5.3%"><b>Study</b>4:00<span class="clash">!</span><span class="ok">✓</span></div>
             <div class="task t-cyan" style="left:84.2%;width:5.3%"><b>Gym</b>8:00</div>
             <div class="link"></div>
 
             <div class="salah" style="left:9.1%"><span>Fajr<small>5:44</small></span></div>
-            <div class="salah" style="left:44.5%"><span>Dhuhr<small>12:26</small></span></div>
-            <div class="salah" style="left:63.5%"><span>Asr<small>4:07</small></span></div>
-            <div class="salah" style="left:71.9%"><span>Maghrib<small>5:44</small></span></div>
+            <div class="salah" style="left:44.5%"><span>Dhuhr<small>12:27</small></span></div>
+            <div class="salah" style="left:63.5%"><span>Asr<small>4:08</small></span></div>
+            <div class="salah" style="left:71.9%"><span>Maghrib<small>5:45</small></span></div>
             <div class="salah" style="left:79%"><span>Isha<small>7:05</small></span></div>
           </div>
         </div>
-        <div class="day-foot"><span class="dot"></span>Your 4:00 PM meeting overlaps Asr. Deenritm flags the clash and suggests starting at 4:27 PM, after your salah block. You decide whether to move it.</div>
+        <ol class="day-list">
+          <li class="s"><time>12:27</time><b>Dhuhr</b></li>
+          <li><time>1:00</time><b>Lunch</b></li>
+          <li class="was"><time>4:00</time><b>Study</b><small>overlaps Asr</small></li>
+          <li class="s"><time>4:08</time><b>Asr</b></li>
+          <li class="now"><time>4:28</time><b>Study</b><small>moved</small></li>
+          <li class="s"><time>5:45</time><b>Maghrib</b></li>
+        </ol>
+        <div class="day-foot"><span class="dot"></span>Your 4:00 PM study session overlaps Asr, so Deenritm starts it at 4:28 PM, after your salah block. Tap Keep to put it back, or turn this off in Settings.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STORY: pinned scene, one day from Fajr to Isha ========== -->
+  <section class="story" id="day" aria-label="A day with Deenritm, from Fajr to Isha">
+    <div class="pin">
+      <div class="skies" aria-hidden="true">
+        <div class="sky sky-0 on"></div><div class="sky sky-1"></div><div class="sky sky-2"></div><div class="sky sky-3"></div><div class="sky sky-4"></div>
+        <div class="stars"></div>
+        <div class="sun"></div>
+        <div class="moon"><svg viewBox="28 26 50 56"><path fill="#F4F0DC" fill-rule="evenodd" d="M68.6,32.5 A26,26 0 1,0 68.6,75.5 A22,22 0 1,1 68.6,32.5 Z"/></svg></div>
+        <svg class="skyline" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice"><path d="M0 220V168h90v-18h70v18h60V92l9-26 9 26v76h52v-14c0-34 26-52 58-70 32 18 58 36 58 70v14h52V92l9-26 9 26v76h84v-24h66v24h150v-12h80v12h120v-30h54v30h70V112l8-22 8 22v56h34v-8c0-24 18-38 42-52 24 14 42 28 42 52v8h34v-56l8-22 8 22v56h94v-20h62v20h92v52z"/></svg>
+      </div>
+      <div class="wrap">
+        <div class="story-text">
+          <ol class="rail"><li><button type="button" data-go="0"><i></i><span>Fajr</span></button></li><li><button type="button" data-go="1"><i></i><span>Dhuhr</span></button></li><li><button type="button" data-go="2"><i></i><span>Asr</span></button></li><li><button type="button" data-go="3"><i></i><span>Maghrib</span></button></li><li><button type="button" data-go="4"><i></i><span>Isha</span></button></li></ol>
+          <div class="scenes">
+            <article class="scene on">
+              <p class="when"><b>Fajr</b> 5:44 AM</p>
+              <h3>Begin with the morning duas</h3>
+              <p>Read them between Fajr and sunrise. Each dua shows how many times to read it and where it comes from.</p>
+            </article>
+            <article class="scene">
+              <p class="when"><b>Dhuhr</b> 12:27 PM</p>
+              <h3>Plan with salah already in place</h3>
+              <p>Every prayer holds its own block on your timeline. Work, lunch and meetings go around it.</p>
+            </article>
+            <article class="scene">
+              <p class="when"><b>Asr</b> 4:08 PM</p>
+              <h3>Tie a task to a salah</h3>
+              <p>Gym, 20 minutes after Asr. The prayer time shifts through the year, and your task shifts with it.</p>
+            </article>
+            <article class="scene">
+              <p class="when"><b>Maghrib</b> 5:45 PM</p>
+              <h3>Find the hadith you need</h3>
+              <p>Search Sahih al-Bukhari and Sahih Muslim by topic, in English, Urdu or roman Urdu, without internet.</p>
+            </article>
+            <article class="scene">
+              <p class="when"><b>Isha</b> 7:05 PM</p>
+              <h3>End the day with the Quran</h3>
+              <p>Arabic with Urdu and English under each ayah. Bookmark one, or continue where you stopped.</p>
+            </article>
+          </div>
+        </div>
+        <div class="story-phone" aria-hidden="true">
+          <div class="device">
+            <div class="screen">
+              <img class="on" src="assets/img/5-duas.webp" width="600" height="1222" loading="lazy" decoding="async" alt="">
+              <img src="assets/img/2-myday.webp" width="600" height="1222" loading="lazy" decoding="async" alt="">
+              <img src="assets/img/7-add-task.webp" width="600" height="1222" loading="lazy" decoding="async" alt="">
+              <img src="assets/img/3-hadith.webp" width="600" height="1222" loading="lazy" decoding="async" alt="">
+              <img src="assets/img/6-quran.webp" width="600" height="1222" loading="lazy" decoding="async" alt="">
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -150,16 +214,16 @@
     <div class="wrap">
       <div class="reveal">
         <span class="kicker">Features</span>
-        <h2 class="section-title">Everything for your salah,<br>all in one app</h2>
-        <p class="section-sub">Prayer times, a planner, the Quran and daily prayer tools, designed together so they work as one.</p>
+        <h2 class="section-title">Everything for your salah, all in one app</h2>
+        <p class="section-sub">Prayer times, a planner, the Quran, hadith, duas and prayer tools, designed together so they work as one.</p>
       </div>
 
       <div class="bento">
         <article class="tile w4 lime folder wide-m reveal">
           <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></div>
-          <h3>Clash warnings, live as you type</h3>
-          <p>Add a task and see straight away if it overlaps a salah, with a one-tap fix to the next free slot. Meetings imported from your calendar are checked too.</p>
-          <div class="media"><img src="assets/img/clash.webp" width="640" height="226" loading="lazy" alt="Warning: This overlaps Asr at 4:07 PM, with a button to start at 4:27 PM instead"></div>
+          <h3>Tasks that fit around salah</h3>
+          <p>If a task would overlap a salah, it goes just before or just after, whichever is closer to the time you asked for. Or tie a task to a salah, such as 20 minutes after Asr, and it follows the prayer time every day. Calendar meetings are never moved, only flagged.</p>
+          <div class="media"><div class="fit"><b>Will start at 4:28 PM, after Asr</b><span>4:00 PM overlaps Asr (4:08 PM)</span><i>Keep 4:00 PM</i></div></div>
         </article>
 
         <article class="tile w2 reveal" style="--d:.08s">
@@ -176,7 +240,7 @@
           <div class="notif" aria-hidden="true">
             <div class="notif-top"><svg viewBox="0 0 108 108"><rect width="108" height="108" rx="24" fill="#232D3F"/><path fill="#C8EE9C" fill-rule="evenodd" d="M68.6,32.5 A26,26 0 1,0 68.6,75.5 A22,22 0 1,1 68.6,32.5 Z"/></svg>Deenritm · now</div>
             <b>It's time for Asr</b>
-            <span>Adhan time 4:07 PM · Karachi</span>
+            <span>Adhan time 4:08 PM · Karachi</span>
             <div class="notif-act">Mark as prayed</div>
           </div>
         </article>
@@ -184,7 +248,7 @@
         <article class="tile w2 reveal" style="--d:.08s">
           <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z"/></svg></div>
           <h3>Quran reader &amp; search</h3>
-          <p>All 114 surahs and 30 paras with Urdu and English translation. Search in Arabic, Urdu, English or by reference.</p>
+          <p>All 114 surahs and 30 paras with Urdu and English translation. Search in Arabic, Urdu, English or by reference, and bookmark any ayah. Looking one up never moves your reading place.</p>
           <div class="ayah" lang="ar">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</div>
           <div class="ayah-tr">In the name of Allah, the Most Gracious, the Most Merciful</div>
         </article>
@@ -196,9 +260,30 @@
           <div class="compass-wrap"><div class="compass"><div class="needle"></div></div></div>
         </article>
 
+        <article class="tile w2 reveal">
+          <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div>
+          <h3>Hadith, searchable offline</h3>
+          <p>Sahih al-Bukhari and Sahih Muslim in Arabic, English and Urdu. Browse by book, tap a topic, or search in English, Urdu or roman Urdu. Shia mode has graded narrations from al-Kafi, in Arabic and English.</p>
+          <div class="methods"><span>parents</span><span>biwi</span><span lang="ur" dir="rtl">بیوی</span><span>bukhari 5027</span></div>
+        </article>
+
+        <article class="tile w2 reveal" style="--d:.08s">
+          <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M4.2 8.2l2 2M1.5 17h3M19.5 17h3M17.8 10.2l2-2M7 17a5 5 0 0 1 10 0M2 21h20"/></svg></div>
+          <h3>Morning &amp; evening duas</h3>
+          <p>Opens on the right list for the time of day, with when to read it, how many times, and the source for every dua. A counter keeps track and starts fresh each sitting.</p>
+          <div class="sitting" aria-hidden="true"><div class="on"><b>Morning</b>Subah ki duaen</div><div><b>Evening</b>Shaam ki duaen</div></div>
+        </article>
+
+        <article class="tile w2 reveal" style="--d:.16s">
+          <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></div>
+          <h3>Share as a picture</h3>
+          <p>Turn a hadith or dua into a picture in four colours, with Arabic, Urdu or English and always the source, then send it with any app on your phone.</p>
+          <div class="swatches" aria-hidden="true"><i style="background:var(--lime)"></i><i style="background:var(--nav)"></i><i style="background:#fff"></i><i style="background:var(--lavender)"></i></div>
+        </article>
+
         <article class="tile w3 reveal">
           <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="5" cy="12" r="2"/></svg></div>
-          <h3>Tasbih &amp; adhkar</h3>
+          <h3>Tasbih counter</h3>
           <p>Custom tasbih sets, a count that stays when you leave the screen, a daily history, and morning and evening adhkar reminders.</p>
           <div class="tasbih">
             <button type="button" id="tasbih" aria-label="Tap to count">0</button>
@@ -240,9 +325,9 @@
             </div>
             <div class="widget-demo" style="padding-top:0">
               <div><b>Fajr</b>5:44 ✓</div>
-              <div><b>Dhuhr</b>12:26 ✓</div>
-              <div class="on"><b>Asr</b>4:07</div>
-              <div><b>Maghrib</b>5:44</div>
+              <div><b>Dhuhr</b>12:27 ✓</div>
+              <div class="on"><b>Asr</b>4:08</div>
+              <div><b>Maghrib</b>5:45</div>
               <div><b>Isha</b>7:05</div>
             </div>
           </div>
@@ -251,65 +336,24 @@
     </div>
   </section>
 
-  <!-- ========== SHOWCASE ========== -->
-  <section style="padding-top:40px">
-    <div class="wrap">
-      <div class="show">
-        <div class="show-media reveal">
-          <div class="blob cyan"></div>
-          <div class="chip" style="top:90px;right:4%"><span class="ic" style="background:var(--lime)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><span><b>3 meetings synced</b><small>from Google Calendar</small></span></div>
-          <div class="device"><div class="screen"><img src="assets/img/2-myday.webp" width="600" height="1207" loading="lazy" alt="My Day screen: a date strip and a timeline with salah blocks"></div></div>
-        </div>
-        <div class="show-text reveal" style="--d:.1s">
-          <span class="kicker">My Day</span>
-          <h3>Plan with salah already in place</h3>
-          <p>Each prayer gets a protected block on your timeline. Plan your work, study and family time around it.</p>
-          <ul class="ticks">
-            <li><span><b>Day and week views</b> with a date strip you can swipe</span></li>
-            <li><span><b>Repeating tasks</b>: daily, weekdays or custom days</span></li>
-            <li><span><b>Jumu'ah aware</b>: on Fridays Dhuhr shows as Jumu'ah, at your masjid's time</span></li>
-            <li><span><b>"Did you finish?"</b> catches tasks you forgot to tick off</span></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="show flip">
-        <div class="show-media reveal">
-          <div class="blob lime"></div>
-          <div class="chip" style="bottom:110px;left:2%;animation-delay:-3s"><span class="ic" style="background:var(--cyan)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg></span><span><b>Asr in 10 minutes</b><small>Heads-up before the adhan time</small></span></div>
-          <div class="device"><div class="screen"><img src="assets/img/3-salah.webp" width="600" height="1207" loading="lazy" alt="Salah Times screen with Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha"></div></div>
-        </div>
-        <div class="show-text reveal" style="--d:.1s">
-          <span class="kicker">Salah</span>
-          <h3>Every salah, on time</h3>
-          <p>Today's times with per-prayer reminders and a "prayed" tick. You can only mark a salah once its time has started, which keeps your record honest.</p>
-          <ul class="ticks">
-            <li><span><b>Sunnah, nafl &amp; makrooh times</b> shown alongside the prayers</span></li>
-            <li><span><b>High-latitude rules</b> for the UK, Canada and Scandinavia</span></li>
-            <li><span><b>Hijri date</b> adjustable ±2 days for local moon sighting</span></li>
-            <li><span><b>Adhan sound picker</b> and a battery check for on-time alerts</span></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="show">
-        <div class="show-media reveal">
-          <div class="blob lav"></div>
-          <div class="chip" style="top:120px;right:2%;animation-delay:-1.5s"><span class="ic" style="background:var(--lavender)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></svg></span><span><b>Qibla 268° W</b><small>From Karachi</small></span></div>
-          <div class="device"><div class="screen"><img src="assets/img/5-drawer.webp" width="600" height="1207" loading="lazy" alt="Side menu listing Read Quran, Quran tracker, Rakah counter, Qibla, Tasbih, Islamic calendar and Insights"></div></div>
-        </div>
-        <div class="show-text reveal" style="--d:.1s">
-          <span class="kicker">Prayer tools</span>
-          <h3>Your prayer tools, one tap away</h3>
-          <p>The Quran, Qibla, tasbih, rakah counter, Islamic calendar and insights all sit in the side menu.</p>
-          <ul class="ticks">
-            <li><span><b>Daily dua &amp; hadith</b> in Arabic, English and Urdu, with the source</span></li>
-            <li><span><b>Islamic calendar</b> of upcoming dates for your school of thought</span></li>
-            <li><span><b>Jumu'ah card</b> with Surah Al-Kahf reading progress</span></li>
-            <li><span><b>Backup &amp; restore</b> to a file you choose</span></li>
-          </ul>
-        </div>
-      </div>
+  <!-- ========== MORE ========== -->
+  <section class="more">
+    <div class="wrap reveal">
+      <h2>Also in the app</h2>
+      <ul class="ticks">
+        <li><span><b>Day and week views</b>with a date strip you can swipe</span></li>
+        <li><span><b>Repeating tasks</b>daily, weekdays or custom days</span></li>
+        <li><span><b>Jumu'ah aware</b>Dhuhr shows as Jumu'ah on Fridays, at your masjid's time</span></li>
+        <li><span><b>“Did you finish?”</b>catches tasks you forgot to tick off</span></li>
+        <li><span><b>Sunnah, nafl &amp; makrooh times</b>shown alongside the prayers</span></li>
+        <li><span><b>High-latitude rules</b>for the UK, Canada and Scandinavia</span></li>
+        <li><span><b>Hijri date</b>adjustable ±2 days for local moon sighting</span></li>
+        <li><span><b>Adhan sound picker</b>and a battery check for on-time alerts</span></li>
+        <li><span><b>Daily dua &amp; hadith</b>in Arabic, English and Urdu, with the source</span></li>
+        <li><span><b>Islamic calendar</b>of upcoming dates for your school of thought</span></li>
+        <li><span><b>Jumu'ah card</b>with Surah Al-Kahf reading progress</span></li>
+        <li><span><b>Backup &amp; restore</b>to a file you choose</span></li>
+      </ul>
     </div>
   </section>
 
@@ -321,11 +365,14 @@
       <p class="section-sub">Light and dark themes, Urdu with right-to-left layout, and cards that grow with large system fonts.</p>
     </div>
     <div class="gallery reveal" tabindex="0" aria-label="App screenshots, scroll sideways">
-      <figure><div class="device sm"><div class="screen"><img src="assets/img/1-home.webp" width="600" height="1207" loading="lazy" alt="Home screen"></div></div><figcaption>Home<small>Next salah &amp; today</small></figcaption></figure>
-      <figure><div class="device sm"><div class="screen"><img src="assets/img/2-myday.webp" width="600" height="1207" loading="lazy" alt="My Day timeline"></div></div><figcaption>My Day<small>Tasks with salah blocks</small></figcaption></figure>
-      <figure><div class="device sm"><div class="screen"><img src="assets/img/3-salah.webp" width="600" height="1207" loading="lazy" alt="Salah times"></div></div><figcaption>Salah<small>Times &amp; reminders</small></figcaption></figure>
-      <figure><div class="device sm"><div class="screen"><img src="assets/img/4-add.webp" width="600" height="1207" loading="lazy" alt="New task sheet with clash warning"></div></div><figcaption>New task<small>Live clash check</small></figcaption></figure>
-      <figure><div class="device sm"><div class="screen"><img src="assets/img/5-drawer.webp" width="600" height="1207" loading="lazy" alt="Side menu with prayer tools"></div></div><figcaption>Menu<small>Prayer tools</small></figcaption></figure>
+      <figure><div class="device sm"><div class="screen"><img src="assets/img/1-home.webp" width="600" height="1222" loading="lazy" alt="Home screen with the current and next salah and the dua of the day"></div></div><figcaption>Home<small>Next salah &amp; today</small></figcaption></figure>
+      <figure><div class="device sm"><div class="screen"><img src="assets/img/2-myday.webp" width="600" height="1222" loading="lazy" alt="My Day timeline with tasks between salah blocks"></div></div><figcaption>My Day<small>Tasks with salah blocks</small></figcaption></figure>
+      <figure><div class="device sm"><div class="screen"><img src="assets/img/3-hadith.webp" width="600" height="1222" loading="lazy" alt="Hadith search results for Parents"></div></div><figcaption>Hadith<small>Search by topic</small></figcaption></figure>
+      <figure><div class="device sm"><div class="screen"><img src="assets/img/4-share.webp" width="600" height="1222" loading="lazy" alt="Share as a picture sheet with a dua on a green card"></div></div><figcaption>Share<small>Duas &amp; hadith as pictures</small></figcaption></figure>
+      <figure><div class="device sm"><div class="screen"><img src="assets/img/5-duas.webp" width="600" height="1222" loading="lazy" alt="Morning duas with the time to read them and a progress bar"></div></div><figcaption>Duas<small>Morning &amp; evening</small></figcaption></figure>
+      <figure><div class="device sm"><div class="screen"><img src="assets/img/6-quran.webp" width="600" height="1222" loading="lazy" alt="Quran reader open at Al-Faatiha"></div></div><figcaption>Quran<small>Urdu &amp; English</small></figcaption></figure>
+      <figure><div class="device sm"><div class="screen"><img src="assets/img/7-add-task.webp" width="600" height="1222" loading="lazy" alt="New task set to start 20 minutes after Asr"></div></div><figcaption>New task<small>Tied to a salah</small></figcaption></figure>
+      <figure><div class="device sm"><div class="screen"><img src="assets/img/8-salah.webp" width="600" height="1222" loading="lazy" alt="Salah times for Karachi"></div></div><figcaption>Salah<small>Times &amp; reminders</small></figcaption></figure>
     </div>
   </section>
 
@@ -373,7 +420,7 @@
         <div class="spec reveal" id="details">
           <dl>
             <div class="row"><dt>App</dt><dd>Deenritm</dd></div>
-            <div class="row"><dt>Version</dt><dd>0.6.0</dd></div>
+            <div class="row"><dt>Version</dt><dd>0.7.0</dd></div>
             <div class="row"><dt>Package</dt><dd><code>app.deenritm</code></dd></div>
             <div class="row"><dt>Requires</dt><dd>Android 8.0 (API 26) or newer</dd></div>
             <div class="row"><dt>Price</dt><dd>Free: no ads, no in-app purchases</dd></div>
@@ -384,6 +431,7 @@
               <span class="opt">Approximate location</span><span class="opt">Read calendar</span><span>Notifications</span><span>Exact alarms</span><span>Run at startup</span><span>Vibrate</span><span class="opt">Do Not Disturb</span><span class="opt">Battery optimisation</span>
             </dd></div>
             <div class="row"><dt>Quran text</dt><dd>Tanzil Project (tanzil.net), used under its licence</dd></div>
+            <div class="row"><dt>Hadith text</dt><dd>Sahih al-Bukhari, Sahih Muslim and al-Kafi. <a href="terms.html#thirdparty">Sources</a></dd></div>
             <div class="row"><dt>Built with</dt><dd>Kotlin Multiplatform · Compose Multiplatform</dd></div>
             <div class="row"><dt>Developer</dt><dd><a href="https://ahsan2000.github.io/portfolio/" target="_blank" rel="noopener">Ahsan Nawaz</a></dd></div>
           </dl>
@@ -397,6 +445,14 @@
           <details class="faq">
             <summary>Reminders arrive late (especially on Samsung).</summary>
             <div class="a"><ol><li>Phone <strong>Settings → Apps → Deenritm → Battery</strong> → <strong>Unrestricted</strong>.</li><li>Allow notifications for Deenritm.</li><li>Run the battery check in <strong>Settings → Reminders</strong>.</li></ol></div>
+          </details>
+          <details class="faq">
+            <summary>How do I get the app early?</summary>
+            <div class="a"><p>Open the <a href="https://play.google.com/apps/testing/app.deenritm" target="_blank" rel="noopener">Google Play tester page</a>, sign in and tap <strong>Become a tester</strong>. If the install link says the app isn't available, check that Google Play on your phone uses the same account, then try again in a little while.</p></div>
+          </details>
+          <details class="faq">
+            <summary>Why did my task move to another time?</summary>
+            <div class="a"><p>It overlapped a salah, so Deenritm placed it just before or after, at most 3 hours away. Tap <strong>Keep</strong> on the task to put it back, or turn off <strong>Settings → Reminders → Fit tasks around salah</strong> to get a warning instead. Calendar meetings and tasks you've started or finished never move.</p></div>
           </details>
           <details class="faq">
             <summary>Why does it ask for my location?</summary>
@@ -449,13 +505,18 @@
         <div class="app-icon" aria-hidden="true">
           <svg viewBox="0 0 108 108"><rect width="108" height="108" fill="#232D3F"/><path class="crescent" fill="#C8EE9C" fill-rule="evenodd" d="M68.6,32.5 A26,26 0 1,0 68.6,75.5 A22,22 0 1,1 68.6,32.5 Z"/><rect class="bar" fill="#C8EE9C" x="47.8" y="49" width="4.4" height="10" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="54.8" y="45" width="4.4" height="18" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="61.8" y="40" width="4.4" height="28" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="68.8" y="45" width="4.4" height="18" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="75.8" y="49" width="4.4" height="10" rx="2.2"/></svg>
         </div>
-        <h2>Put your day in rhythm.</h2>
-        <p>Deenritm is coming soon to Google Play, free and without ads. Follow the developer for the launch.</p>
+        <h2>Try it before everyone else.</h2>
+        <p>Deenritm is in testing on Google Play, free and without ads. Join the testers to use it now and help shape the launch.</p>
+        <ol class="steps">
+          <li>Open the tester page and sign in with the Google account you use on your phone.</li>
+          <li>Tap <b>Become a tester</b>.</li>
+          <li>Follow the link there to install Deenritm from Google Play.</li>
+        </ol>
         <div class="actions">
-          <span class="btn btn-dark" aria-disabled="true">
+          <a class="btn btn-dark" href="https://play.google.com/apps/testing/app.deenritm" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.2 2.4a1.4 1.4 0 0 0-.7 1.2v16.8c0 .5.3 1 .7 1.2l9.5-9.6-9.5-9.6zm10.9 8.2 2.7-2.7L6.4 1.5l8.7 9.1zm0 2.8-8.7 9.1 11.4-6.4-2.7-2.7zm5.9-2.6-2.4-1.4-2.9 2.6 2.9 2.6 2.4-1.4c.8-.5.8-1.9 0-2.4z"/></svg>
-            <span class="lines"><small>COMING SOON ON</small>Google Play</span>
-          </span>
+            <span class="lines"><small>GOOGLE PLAY TESTING</small>Join the testers</span>
+          </a>
           <a class="btn btn-ghost" href="https://ahsan2000.github.io/portfolio/" target="_blank" rel="noopener">Follow the developer</a>
         </div>
       </div>
@@ -476,7 +537,7 @@
       </div>
       <div>
         <h4>Support</h4>
-        <ul><li><a href="#faq">Help &amp; FAQ</a></li><li><a href="https://ahsan2000.github.io/portfolio/" target="_blank" rel="noopener">Contact</a></li><li><a href="#download">Download</a></li></ul>
+        <ul><li><a href="#faq">Help &amp; FAQ</a></li><li><a href="https://ahsan2000.github.io/portfolio/" target="_blank" rel="noopener">Contact</a></li><li><a href="#download">Join the testers</a></li></ul>
       </div>
       <div>
         <h4>Legal</h4>

@@ -1,4 +1,4 @@
-// Deenritm site: menu, header state, scroll reveal, hero tilt, tasbih demo.
+// Deenritm site: menu, header state, scroll reveal, hero tilt, pinned day scene, tasbih demo.
 (() => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -40,6 +40,87 @@
       tilt.style.transform = `rotateY(${x * 14}deg) rotateX(${-y * 10}deg)`;
     });
     stage.addEventListener('pointerleave', () => { tilt.style.transform = ''; });
+  }
+
+  // Story: the scene stays put while scrolling moves the day from Fajr to Isha
+  const story = document.querySelector('.story');
+  // Checked once per orientation, so a phone's hiding address bar can't switch layouts mid-scroll.
+  const roomy = () => window.innerHeight >= 500;
+  if (story && !reduce) {
+    const scenes = [...story.querySelectorAll('.scene')];
+    const shots = [...story.querySelectorAll('.story-phone img')];
+    const skies = [...story.querySelectorAll('.sky')];
+    const rail = [...story.querySelectorAll('.rail li')];
+    const pin = story.querySelector('.pin');
+    const sun = story.querySelector('.sun');
+    const moon = story.querySelector('.moon');
+    const n = scenes.length;
+    let current = 0, ticking = false, width = window.innerWidth;
+
+    const show = i => {
+      current = i;
+      story.dataset.scene = i;
+      [scenes, shots, rail].forEach(list => list.forEach((el, k) => {
+        el.classList.toggle('on', k === i);
+        el.classList.toggle('past', k < i);
+      }));
+      skies.forEach((el, k) => el.classList.toggle('on', k === i));
+      rail.forEach((el, k) => k === i
+        ? el.firstChild.setAttribute('aria-current', 'step')
+        : el.firstChild.removeAttribute('aria-current'));
+    };
+    const range = () => story.offsetHeight - pin.offsetHeight;
+    // The sun and moon circle the phone, so they never pass behind the text.
+    const phone = story.querySelector('.story-phone .device');
+    const path = { x: 0, rx: 0, top: 0, base: 0 };
+    const measure = () => {
+      const a = pin.getBoundingClientRect(), b = phone.getBoundingClientRect();
+      path.x = b.left - a.left + b.width / 2;
+      path.rx = Math.min(a.width - path.x - 12, b.width / 2 + 110);
+      path.top = b.top - a.top + 4;
+      path.base = a.height * 0.9;
+    };
+    // t = 0 rises on the left, 1 sets on the right.
+    const arc = (el, t) => {
+      const a = Math.PI * (1 - t);
+      el.style.visibility = t > -0.1 && t < 1.1 ? 'visible' : 'hidden';
+      el.style.transform = `translate3d(${path.x + path.rx * Math.cos(a)}px, ${path.base - (path.base - path.top) * Math.sin(a)}px, 0)`;
+    };
+    const draw = () => {
+      ticking = false;
+      if (!story.classList.contains('pinned')) return;
+      const top = story.getBoundingClientRect().top;
+      const p = Math.min(1, Math.max(0, -top / range()));
+      const i = Math.min(n - 1, Math.floor(p * n));
+      if (i !== current) show(i);
+      rail.forEach((el, k) => el.style.setProperty('--f', Math.min(1, Math.max(0, p * n - k))));
+      arc(sun, p / 0.8);             // sets as Maghrib ends
+      arc(moon, (p - 0.76) / 0.5);   // rises for Isha
+    };
+    const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(draw); } };
+    const layout = () => {
+      const on = roomy();
+      story.classList.toggle('pinned', on);
+      story.style.height = on ? `${100 + n * (window.innerWidth > 860 ? 75 : 62)}vh` : '';
+      if (on) measure();
+      draw();
+    };
+    show(0);
+    layout();
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', () => {
+      if (window.innerWidth !== width || !matchMedia('(pointer: coarse)').matches) { width = window.innerWidth; layout(); }
+      else queue();
+    });
+    rail.forEach((el, k) => el.firstChild.addEventListener('click', () => {
+      window.scrollTo({ top: window.scrollY + story.getBoundingClientRect().top + range() * (k + 0.4) / n, behavior: 'smooth' });
+    }));
+  }
+
+  // Pause looping animations in sections nobody is looking at
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('paused', !e.isIntersecting)), { rootMargin: '100px' });
+    document.querySelectorAll('section, .marquee').forEach(el => io.observe(el));
   }
 
   // Tasbih demo: 33 · 33 · 34
