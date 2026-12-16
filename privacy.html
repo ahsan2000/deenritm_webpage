@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · Deenritm</title>
-  <meta name="description" content="Deenritm privacy policy. The app keeps all your data on your phone: no accounts, ads, analytics or servers.">
+  <meta name="description" content="Deenritm privacy policy. Your data stays on your phone: no accounts, ads, analytics or servers of our own. Only Quran audio and book downloads use the internet.">
   <meta name="theme-color" content="#1F2839">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -39,13 +39,13 @@
     <div class="wrap">
       <span class="kicker">Legal</span>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 10 December 2026 · Applies to the Deenritm Android app (<code>app.deenritm</code>)</p>
+      <p class="updated">Last updated: 16 December 2026 · Applies to the Deenritm Android app (<code>app.deenritm</code>)</p>
     </div>
   </div>
   <div class="doc">
     <div class="wrap">
     <div class="summary"><div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/></svg></div><div>
-      <p><strong>In short:</strong> Deenritm keeps everything on your phone. There are no accounts, ads, analytics, trackers or servers. The developer never receives, sees, sells or shares your data.</p></div>
+      <p><strong>In short:</strong> Deenritm keeps your data on your phone. There are no accounts, ads, analytics, trackers or servers of our own. The developer never receives, sees, sells or shares your data. The app works offline. Only two optional features use the internet: Quran audio and book downloads. They fetch files and send nothing about you.</p></div>
     </div>
 
     <nav class="toc" aria-label="Contents">
@@ -55,6 +55,7 @@
         <li><a href="#collect">Data we collect</a></li>
         <li><a href="#device">Data stored on your device</a></li>
         <li><a href="#permissions">Permissions and why</a></li>
+        <li><a href="#internet">Internet use</a></li>
         <li><a href="#backups">Backups</a></li>
         <li><a href="#sharing">Sharing and third parties</a></li>
         <li><a href="#security">Security</a></li>
@@ -70,17 +71,21 @@
     <p>Deenritm ("the app", "we", "us") is a salah-centred day planner for Android, developed and published by independent developer <a href="https://ahsan2000.github.io/portfolio/" target="_blank" rel="noopener">Ahsan Nawaz</a>. This policy explains what information the app uses and how it is handled.</p>
 
     <h2 id="collect"><span class="n">2</span>Data we collect</h2>
-    <p><strong>None.</strong> Deenritm does not collect, transmit or store any personal data on servers. The app has no user accounts and no backend. It does not include advertising, analytics, crash-reporting or tracking software development kits (SDKs), and it does not need an internet connection to work.</p>
+    <p><strong>None.</strong> Deenritm does not collect, transmit or store any personal data on servers. The app has no user accounts and no backend of its own. It does not include advertising, analytics, crash-reporting or tracking software development kits (SDKs). Almost everything works without an internet connection. The two features that do use it are described under <a href="#internet">Internet use</a>.</p>
 
     <h2 id="device"><span class="n">3</span>Data stored on your device</h2>
     <p>To work, the app saves the following in its private storage on your phone. Other apps can't read this storage, and the developer never receives it.</p>
     <ul>
       <li>The name you enter on first launch (used only for the greeting on the Home screen)</li>
       <li>Your tasks, repeating tasks and task categories</li>
-      <li>Your prayer log ("prayed" ticks, qaza records, streaks) and fasting records</li>
+      <li>Your prayer log ("prayed" ticks, whether you prayed in jamaat, qaza records, streaks) and fasting records</li>
+      <li>Your Qaza-e-Umri estimate, the counts still to make up, and your daily pace</li>
       <li>Tasbih counts and custom tasbih sets</li>
-      <li>Quran reading progress, bookmarks and khatam goals</li>
+      <li>Quran reading progress, bookmarks, khatam goals and your recitation settings</li>
+      <li>The surahs you mark for hifz revision and when each is due</li>
       <li>Your progress through the morning and evening duas</li>
+      <li>The figures you type into the zakat calculator, such as gold, silver, cash and prices</li>
+      <li>Books you download, and the last page you read in each</li>
       <li>Settings such as your city or coordinates, calculation method, adjustments, theme, language and reminder choices</li>
     </ul>
 
@@ -88,31 +93,42 @@
     <div class="table-wrap"><table>
       <thead><tr><th>Permission</th><th>Why</th><th>Leaves your phone?</th></tr></thead>
       <tbody>
-        <tr><td>Approximate location <em>(optional)</em></td><td>Calculate prayer times and the Qibla direction for where you are. You can pick a city from a list instead.</td><td class="no">No</td></tr>
+        <tr><td>Approximate location <em>(optional)</em></td><td>Calculate prayer times and the Qibla direction for where you are. You can pick a city from a list instead.</td><td>Not to us. To show your area's name, the app asks Android's built-in place-name service. On most phones Google provides it, so Google may receive the coordinates under its own privacy policy. Picking a city from the list avoids this.</td></tr>
         <tr><td>Read calendar <em>(optional, read-only)</em></td><td>Show your meetings for the next 14 days in your plan and warn when they clash with salah. The app never changes or deletes calendar events.</td><td class="no">No</td></tr>
         <tr><td>Notifications, exact alarms</td><td>Salah, Sehri, Iftar, task and adhkar reminders at the right time</td><td class="no">No</td></tr>
         <tr><td>Run at startup</td><td>Restore your reminders after the phone restarts or the time changes</td><td class="no">No</td></tr>
         <tr><td>Vibrate</td><td>Vibrate with reminders</td><td class="no">No</td></tr>
         <tr><td>Do Not Disturb access <em>(optional)</em></td><td>Silence interruptions while the rakah counter is open. Your own DND setting is saved and restored afterwards.</td><td class="no">No</td></tr>
         <tr><td>Ignore battery optimisation <em>(optional)</em></td><td>Let reminders arrive on time on phones that delay alarms</td><td class="no">No</td></tr>
+        <tr><td>Internet <em>(used only when you ask)</em></td><td>Stream Quran recitation, and download a book for the library. See <a href="#internet">Internet use</a>.</td><td>Only the request for the file. Nothing about you or your data.</td></tr>
+        <tr><td>Foreground service (media playback), keep awake</td><td>Keep the Quran recitation playing with the screen off, with Play, Pause and Stop in a notification</td><td class="no">No</td></tr>
         <tr><td>Light / proximity / compass sensors</td><td>Count sajdahs in the rakah counter and point the Qibla compass. Readings are used live and never stored.</td><td class="no">No</td></tr>
       </tbody>
     </table></div>
     <p>The app never uses your camera or microphone. You can turn off any optional permission at any time in your phone's settings. The rest of the app keeps working.</p>
 
-    <h2 id="backups"><span class="n">5</span>Backups</h2>
+    <h2 id="internet"><span class="n">5</span>Internet use</h2>
+    <p>Deenritm works offline. It connects to the internet only when you use one of these two features:</p>
+    <ul>
+      <li><strong>Quran audio.</strong> When you press play, the recitation streams one ayah at a time from <a href="https://everyayah.com" target="_blank" rel="noopener">EveryAyah.com</a>. The audio is played and not kept.</li>
+      <li><strong>Books.</strong> When you download a book in the library, the file comes from where it is published, currently the <a href="https://archive.org" target="_blank" rel="noopener">Internet Archive (archive.org)</a>. The book is saved in the app's private storage until you remove it, and then reads offline.</li>
+    </ul>
+    <p>Like any website you visit, these servers see your device's IP address and which file was requested. The request also carries a short label for the app or your phone's media player. The app sends nothing else: no name, no account, no location, and none of your tasks, prayers, qaza, zakat figures or other data. EveryAyah.com and archive.org are run by others, and their own privacy policies apply. Deenritm has no server of its own and receives nothing from these requests.</p>
+    <p>If you never play a recitation or download a book, the app never connects to the internet.</p>
+
+    <h2 id="backups"><span class="n">6</span>Backups</h2>
     <p>Deenritm only creates a backup file when you tap <strong>Back up</strong> in <em>Settings → Backup &amp; restore</em>, and it saves the file wherever you choose. You control where that file goes and who you share it with.</p>
     <p>Android's own device backup may also copy the app's settings to your Google account, depending on your phone's backup settings. Google handles that backup under its own privacy policy. You can turn it off in your phone's settings.</p>
 
-    <h2 id="sharing"><span class="n">6</span>Sharing and third parties</h2>
-    <p>We do not sell, rent, trade or share any data, because we never collect any. The app contains no third-party advertising or analytics services.</p>
-    <p>When you share a hadith or dua, the app creates the picture or text on your phone and hands it to the app you pick in Android's share menu. That app's own privacy policy then applies. Shared pictures are kept briefly in the app's private cache, and pictures more than an hour old are deleted the next time you share one.</p>
+    <h2 id="sharing"><span class="n">7</span>Sharing and third parties</h2>
+    <p>We do not sell, rent, trade or share any data, because we never collect any. The app contains no third-party advertising or analytics services. Quran audio and book downloads come from the outside sources described under <a href="#internet">Internet use</a>.</p>
+    <p>When you share a hadith, dua, one of the 99 Names or a summary of your week, the app creates the picture or text on your phone and hands it to the app you pick in Android's share menu. That app's own privacy policy then applies. Shared pictures are kept briefly in the app's private cache, and pictures more than an hour old are deleted the next time you share one.</p>
     <p>If you tap an external link in the app (for example, the developer's portfolio), it opens in your browser, and that website's own privacy policy applies.</p>
 
-    <h2 id="security"><span class="n">7</span>Security</h2>
-    <p>Your data stays in the app's private storage, which Android protects from other apps. Keep your phone secured with a screen lock, and store any exported backup files somewhere safe, because they contain your tasks and prayer records.</p>
+    <h2 id="security"><span class="n">8</span>Security</h2>
+    <p>Your data stays in the app's private storage, which Android protects from other apps. Audio and books are fetched over secure HTTPS connections. Keep your phone secured with a screen lock, and store any exported backup files somewhere safe, because they contain your tasks, prayer and qaza records, and zakat figures.</p>
 
-    <h2 id="delete"><span class="n">8</span>Deleting your data</h2>
+    <h2 id="delete"><span class="n">9</span>Deleting your data</h2>
     <ul>
       <li>Uninstalling Deenritm deletes everything it stored.</li>
       <li>Or go to <strong>Phone Settings → Apps → Deenritm → Storage → Clear data</strong>.</li>
@@ -120,16 +136,16 @@
     </ul>
     <p>The developer holds no copy of your data, so there is nothing else to request or delete.</p>
 
-    <h2 id="children"><span class="n">9</span>Children</h2>
-    <p>Deenritm is suitable for general audiences and does not knowingly collect personal information from anyone, including children under 13. Because no data leaves the device, no child's data is ever collected by us.</p>
+    <h2 id="children"><span class="n">10</span>Children</h2>
+    <p>Deenritm is suitable for general audiences and does not knowingly collect personal information from anyone, including children under 13. Because your data never leaves the device to reach us, no child's data is ever collected by us.</p>
 
-    <h2 id="rights"><span class="n">10</span>Your rights</h2>
+    <h2 id="rights"><span class="n">11</span>Your rights</h2>
     <p>Under laws such as the GDPR, you may have rights to access, correct, delete or move your personal data. With Deenritm, you already have full control: all data is on your device, where you can view, edit, export or delete it at any time.</p>
 
-    <h2 id="changes"><span class="n">11</span>Changes to this policy</h2>
+    <h2 id="changes"><span class="n">12</span>Changes to this policy</h2>
     <p>If this policy changes, the new version will be posted on this page with a new "Last updated" date. If the app ever starts collecting data, this policy will be updated before that version is released.</p>
 
-    <h2 id="contact"><span class="n">12</span>Contact</h2>
+    <h2 id="contact"><span class="n">13</span>Contact</h2>
     <p>For questions about this policy or your privacy, contact the developer through <a href="https://ahsan2000.github.io/portfolio/" target="_blank" rel="noopener">ahsan2000.github.io/portfolio</a> or the contact link in the app's <strong>About</strong> screen.</p>
     </div>
   </div>

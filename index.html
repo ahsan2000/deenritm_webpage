@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Deenritm: Your day, in rhythm with your deen</title>
-  <meta name="description" content="Deenritm is a salah-centred day planner for Android. Prayer times calculated on your phone, reminders before every salah, tasks that fit around it, a Quran reader, hadith, daily duas, Qibla and a rakah counter. No accounts, no ads, no tracking.">
+  <meta name="description" content="Deenritm is a salah-centred day planner for Android. Prayer times calculated on your phone, reminders before every salah, tasks that fit around it, a Quran reader with audio, hadith, daily duas, Qibla and a rakah counter. No accounts, no ads, no tracking.">
   <meta name="theme-color" content="#1F2839">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="icon" href="assets/img/icon-192.png" sizes="192x192">
@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="assets/style.css">
   <script>document.documentElement.classList.replace("no-js","js")</script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"MobileApplication","name":"Deenritm","operatingSystem":"Android 8.0+","applicationCategory":"LifestyleApplication","softwareVersion":"0.8.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ahsan Nawaz","url":"https://ahsan2000.github.io/portfolio/"}}
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Deenritm","operatingSystem":"Android 8.0+","applicationCategory":"LifestyleApplication","softwareVersion":"0.9.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ahsan Nawaz","url":"https://ahsan2000.github.io/portfolio/"}}
   </script>
 </head>
 <body>
@@ -51,7 +51,7 @@
         <div class="app-icon" aria-hidden="true">
           <svg viewBox="0 0 108 108"><rect width="108" height="108" fill="#232D3F"/><path class="crescent" fill="#C8EE9C" fill-rule="evenodd" d="M68.6,32.5 A26,26 0 1,0 68.6,75.5 A22,22 0 1,1 68.6,32.5 Z"/><rect class="bar" fill="#C8EE9C" x="47.8" y="49" width="4.4" height="10" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="54.8" y="45" width="4.4" height="18" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="61.8" y="40" width="4.4" height="28" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="68.8" y="45" width="4.4" height="18" rx="2.2"/><rect class="bar" fill="#C8EE9C" x="75.8" y="49" width="4.4" height="10" rx="2.2"/></svg>
         </div>
-        <div class="pill"><b>New</b> v0.8: 40 masnoon duas</div>
+        <div class="pill"><b>New</b> v0.9: Quran audio, hifz &amp; zakat</div>
         <h1>Your day, <span class="hl">in rhythm</span> with your deen.</h1>
         <p class="lead">Deenritm is the day planner built around the five daily prayers. It knows when every salah is, reminds you before it starts, fits your tasks around it, and warns you when a meeting clashes.</p>
         <div class="actions">
@@ -97,8 +97,8 @@
   <!-- ========== MARQUEE ========== -->
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span>Prayer times offline</span><span>Tasks that fit around salah</span><span>Salah reminders</span><span>Quran reader &amp; search</span><span>Bukhari &amp; Muslim offline</span><span>Morning &amp; evening duas</span><span>40 masnoon duas</span><span>Share as a picture</span><span>Qibla compass</span><span>Tasbih counter</span><span>Rakah counter</span><span>Calendar sync</span><span>Home-screen widgets</span><span>Ramadan mode</span><span>Sunni &amp; Shia modes</span><span>Light &amp; dark themes</span>
-      <span>Prayer times offline</span><span>Tasks that fit around salah</span><span>Salah reminders</span><span>Quran reader &amp; search</span><span>Bukhari &amp; Muslim offline</span><span>Morning &amp; evening duas</span><span>40 masnoon duas</span><span>Share as a picture</span><span>Qibla compass</span><span>Tasbih counter</span><span>Rakah counter</span><span>Calendar sync</span><span>Home-screen widgets</span><span>Ramadan mode</span><span>Sunni &amp; Shia modes</span><span>Light &amp; dark themes</span>
+      <span>Prayer times offline</span><span>Tasks that fit around salah</span><span>Salah reminders</span><span>Quran reader &amp; search</span><span>Quran audio</span><span>Hifz revision</span><span>Qaza-e-Umri</span><span>Zakat calculator</span><span>Bukhari &amp; Muslim offline</span><span>Morning &amp; evening duas</span><span>40 masnoon duas</span><span>Share as a picture</span><span>Qibla compass</span><span>Tasbih counter</span><span>Rakah counter</span><span>Calendar sync</span><span>Home-screen widgets</span><span>Ramadan mode</span><span>Sunni &amp; Shia modes</span><span>Light &amp; dark themes</span>
+      <span>Prayer times offline</span><span>Tasks that fit around salah</span><span>Salah reminders</span><span>Quran reader &amp; search</span><span>Quran audio</span><span>Hifz revision</span><span>Qaza-e-Umri</span><span>Zakat calculator</span><span>Bukhari &amp; Muslim offline</span><span>Morning &amp; evening duas</span><span>40 masnoon duas</span><span>Share as a picture</span><span>Qibla compass</span><span>Tasbih counter</span><span>Rakah counter</span><span>Calendar sync</span><span>Home-screen widgets</span><span>Ramadan mode</span><span>Sunni &amp; Shia modes</span><span>Light &amp; dark themes</span>
     </div>
   </div>
 
@@ -190,7 +190,7 @@
             <article class="scene">
               <p class="when"><b>Isha</b> 7:05 PM</p>
               <h3>End the day with the Quran</h3>
-              <p>Arabic with Urdu and English under each ayah. Bookmark one, or continue where you stopped.</p>
+              <p>Read it with Urdu and English, or listen to one of eight reciters, with the ayah highlighted as it plays.</p>
             </article>
           </div>
         </div>
@@ -292,7 +292,46 @@
           <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="1.5"/><circle cx="12" cy="5" r="1.5"/><circle cx="19" cy="5" r="1.5"/><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/><circle cx="5" cy="19" r="1.5"/><circle cx="12" cy="19" r="1.5"/><circle cx="19" cy="19" r="1.5"/></svg></div>
           <h3>Find everything in Explore</h3>
           <p>Every tool has its place in one tab, sorted by topic. Search and settings stay at the top of the screen.</p>
-          <div class="sitting" aria-hidden="true"><div><b>Quran</b>Reader, tracker</div><div><b>Duas &amp; dhikr</b>Duas, tasbih</div><div><b>Salah tools</b>Qibla, rakah, insights</div><div><b>Learn</b>Hadith, Islamic calendar</div></div>
+          <div class="sitting" aria-hidden="true"><div><b>Quran</b>Reader, tracker, hifz</div><div><b>Duas &amp; dhikr</b>Duas, tasbih, 99 Names</div><div><b>Salah tools</b>Qibla, rakah, qaza</div><div><b>Learn</b>Hadith, zakat, calendar</div><div><b>Library</b>Books to read offline</div></div>
+        </article>
+
+        <article class="tile w2 lime reveal">
+          <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></div>
+          <h3>Listen to the Quran</h3>
+          <p>Eight reciters, from any ayah or a whole surah. Repeat each ayah, hear the Urdu translation after it, and keep listening with the screen off. The ayah being recited is highlighted. Needs internet.</p>
+          <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+
+        <article class="tile w2 reveal" style="--d:.08s">
+          <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3>Hifz revision</h3>
+          <p>Mark the surahs you know and they come back for revision after 1, 3, 7, 14, 30 and 60 days. Test yourself with the ayahs hidden, and see what's due on Home.</p>
+          <div class="methods"><span>1 day</span><span>3</span><span>7</span><span>14</span><span>30</span><span>60</span></div>
+        </article>
+
+        <article class="tile w2 reveal" style="--d:.16s">
+          <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M8 7h8M8 11h6"/></svg></div>
+          <h3>Library</h3>
+          <p>Download a book once and read it offline, with pages that turn right to left for Urdu and pinch to zoom. The first book is <em>Momin Ka Hathyar</em>.</p>
+        </article>
+
+        <article class="tile w2 reveal">
+          <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l3-3 3 3 5-6"/></svg></div>
+          <h3>Qaza-e-Umri</h3>
+          <p>Estimate the salah you missed over the years, pick a daily pace and see your finish date. Tick off each day's qaza from Home, or add it to My Day.</p>
+        </article>
+
+        <article class="tile w2 cyan reveal" style="--d:.08s">
+          <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></div>
+          <h3>Zakat &amp; fitrana</h3>
+          <p>Enter your gold, silver and savings with today's prices, by tola or gram. It checks the nisab and works out 2.5% zakat and fitrana per person. Shia mode shows khums.</p>
+        </article>
+
+        <article class="tile w2 lav reveal" style="--d:.16s">
+          <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.4 7.2 16.9l.9-5.4-3.9-3.8 5.4-.8z"/></svg></div>
+          <h3>99 Names of Allah</h3>
+          <p>A name for each day, with its meaning. Search by number, Arabic, spelling or meaning, and share a name as a picture.</p>
+          <div class="ayah" lang="ar" style="font-size:1.6rem">ٱلرَّحْمَٰنُ ٱلرَّحِيمُ</div>
         </article>
 
         <article class="tile w3 reveal">
@@ -321,7 +360,7 @@
         <article class="tile w2 reveal" style="--d:.08s">
           <div class="dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 15l4-4 3 3 6-6"/></svg></div>
           <h3>Insights &amp; qaza</h3>
-          <p>Prayer streaks, a 30-day chart, a qaza list that starts from the day you install, a Quran khatam tracker, and fast tracking in Ramadan with Sehri and Iftar alerts.</p>
+          <p>Prayer streaks, how many you prayed in jamaat, a 30-day chart, a qaza list that starts from the day you install, a Quran khatam tracker, and fast tracking in Ramadan with Sehri and Iftar alerts.</p>
         </article>
 
         <article class="tile w2 reveal" style="--d:.16s">
@@ -356,7 +395,9 @@
       <h2>Also in the app</h2>
       <ul class="ticks">
         <li><span><b>Day and week views</b>with a date strip you can swipe</span></li>
-        <li><span><b>Repeating tasks</b>daily, weekdays or custom days</span></li>
+        <li><span><b>Repeating tasks</b>daily, weekdays, custom days or monthly</span></li>
+        <li><span><b>Jamaat tracking</b>mark each salah as alone or in jamaat</span></li>
+        <li><span><b>Share my week</b>salah, jamaat, Quran and dhikr as a picture</span></li>
         <li><span><b>Jumu'ah aware</b>Dhuhr shows as Jumu'ah on Fridays, at your masjid's time</span></li>
         <li><span><b>“Did you finish?”</b>catches tasks you forgot to tick off</span></li>
         <li><span><b>Sunnah, nafl &amp; makrooh times</b>shown alongside the prayers</span></li>
@@ -403,18 +444,18 @@
             <svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1 2 5v8c0 6.6 4.3 12.4 10 14 5.7-1.6 10-7.4 10-14V5z" fill="#C8EE9C"/><path d="M7.5 14.2l3.2 3.2 6-6.4" fill="none" stroke="#1B2333" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
           <div class="stat-row" style="justify-content:center">
-            <div class="stat"><b>0</b><span>bytes sent to servers</span></div>
+            <div class="stat"><b>0</b><span>bytes of your data sent anywhere</span></div>
             <div class="stat"><b>0</b><span>ads or trackers</span></div>
           </div>
         </div>
         <div>
           <span class="kicker">Private by design</span>
           <h2 class="section-title">Your worship stays between you and Allah</h2>
-          <p class="section-sub" style="margin-bottom:30px">Deenritm has no servers and no accounts. Prayer times are calculated on your phone, and your tasks and prayer log never leave it.</p>
+          <p class="section-sub" style="margin-bottom:30px">Deenritm has no servers and no accounts. Prayer times are calculated on your phone, and your tasks, prayer log and qaza never leave it.</p>
           <ul class="checks">
             <li>No sign-up or account</li>
             <li>No ads, analytics or tracking</li>
-            <li>Works fully offline</li>
+            <li>Offline, except Quran audio and books</li>
             <li>Location &amp; calendar are optional</li>
             <li>Calendar access is read-only</li>
             <li>Backups only when you make one</li>
@@ -437,17 +478,18 @@
         <div class="spec reveal" id="details">
           <dl>
             <div class="row"><dt>App</dt><dd>Deenritm</dd></div>
-            <div class="row"><dt>Version</dt><dd>0.8.0</dd></div>
+            <div class="row"><dt>Version</dt><dd>0.9.0</dd></div>
             <div class="row"><dt>Package</dt><dd><code>app.deenritm</code></dd></div>
             <div class="row"><dt>Requires</dt><dd>Android 8.0 (API 26) or newer</dd></div>
             <div class="row"><dt>Price</dt><dd>Free: no ads, no in-app purchases</dd></div>
             <div class="row"><dt>Languages</dt><dd>English, اردو Urdu (RTL)</dd></div>
-            <div class="row"><dt>Internet</dt><dd>Not required</dd></div>
+            <div class="row"><dt>Internet</dt><dd>Only for Quran audio and book downloads</dd></div>
             <div class="row"><dt>Data collected</dt><dd>None. See the <a href="privacy.html">privacy policy</a></dd></div>
             <div class="row"><dt>Permissions</dt><dd class="perm">
-              <span class="opt">Approximate location</span><span class="opt">Read calendar</span><span>Notifications</span><span>Exact alarms</span><span>Run at startup</span><span>Vibrate</span><span class="opt">Do Not Disturb</span><span class="opt">Battery optimisation</span>
+              <span class="opt">Approximate location</span><span class="opt">Read calendar</span><span>Notifications</span><span>Exact alarms</span><span>Run at startup</span><span>Vibrate</span><span class="opt">Do Not Disturb</span><span class="opt">Battery optimisation</span><span>Internet</span><span>Media playback</span>
             </dd></div>
             <div class="row"><dt>Quran text</dt><dd>Tanzil Project (tanzil.net), used under its licence</dd></div>
+            <div class="row"><dt>Quran audio</dt><dd>Streamed from EveryAyah.com</dd></div>
             <div class="row"><dt>Hadith text</dt><dd>Sahih al-Bukhari, Sahih Muslim and al-Kafi. <a href="terms.html#thirdparty">Sources</a></dd></div>
             <div class="row"><dt>Built with</dt><dd>Kotlin Multiplatform · Compose Multiplatform</dd></div>
             <div class="row"><dt>Developer</dt><dd><a href="https://ahsan2000.github.io/portfolio/" target="_blank" rel="noopener">Ahsan Nawaz</a></dd></div>
@@ -473,7 +515,11 @@
           </details>
           <details class="faq">
             <summary>Why does it ask for my location?</summary>
-            <div class="a"><p>Only to calculate prayer times and the Qibla direction on your phone. It's optional, so you can pick a city instead. Your location is never sent anywhere.</p></div>
+            <div class="a"><p>Only to calculate prayer times and the Qibla direction on your phone. It's optional, so you can pick a city instead. Deenritm never sends your location to us. To show your area's name, Android's own place-name service may look it up, as the <a href="privacy.html#permissions">privacy policy</a> explains.</p></div>
+          </details>
+          <details class="faq">
+            <summary>Does Deenritm need the internet?</summary>
+            <div class="a"><p>No. Prayer times, reminders, the Quran text, hadith and duas all work offline. Only Quran audio and book downloads use the internet, and only when you press play or download. They fetch the file and send nothing about you.</p></div>
           </details>
           <details class="faq">
             <summary>Will calendar sync change my meetings?</summary>

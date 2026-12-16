@@ -682,3 +682,11 @@ details.faq .a ol { padding-left: 20px; }
 .paused *, .paused *::before, .paused *::after { animation-play-state: paused !important; }
 
 .lime .methods span { background: rgba(27,35,51,.08); color: var(--ink); border-color: rgba(27,35,51,.18); }
+
+.sitting div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.eq { margin-top: auto; padding-top: 24px; display: flex; gap: 6px; align-items: center; height: 74px; }
+.eq i { width: 8px; height: 100%; border-radius: 6px; background: var(--ink); transform-origin: center; animation: eq 1.2s ease-in-out infinite; }
+.eq i:nth-child(2) { animation-delay: -.2s; } .eq i:nth-child(3) { animation-delay: -.5s; } .eq i:nth-child(4) { animation-delay: -.1s; }
+.eq i:nth-child(5) { animation-delay: -.7s; } .eq i:nth-child(6) { animation-delay: -.35s; } .eq i:nth-child(7) { animation-delay: -.9s; }
+@keyframes eq { 0%,100% { transform: scaleY(.25); } 50% { transform: scaleY(.9); } }
+.tile.lav .ayah { color: var(--ink); }
