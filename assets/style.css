@@ -691,5 +691,35 @@ details.faq .a ol { padding-left: 20px; }
 @keyframes eq { 0%,100% { transform: scaleY(.25); } 50% { transform: scaleY(.9); } }
 .tile.lav .ayah { color: var(--ink); }
 
-.arcdemo { margin-top: auto; padding-top: 22px; }
-.arcdemo svg { width: 100%; max-width: 340px; height: auto; display: block; }
+
+/* living sky demo on the "Home screen that follows the sky" tile; site.js moves the day along */
+.skydemo { position: relative; margin-top: auto; border-radius: 22px; overflow: hidden; isolation: isolate; box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); }
+.tile:has(.skydemo) > p { margin-bottom: 22px; }
+.skydemo .sk { position: absolute; inset: 0; z-index: -1; opacity: 0; transition: opacity 1.4s ease; }
+.skydemo .sk.on { opacity: 1; }
+.sk-0 { background: linear-gradient(180deg, #2a3158 0%, #6a4f78 60%, #c27d6a 100%); }
+.sk-1 { background: linear-gradient(180deg, #3b7fb8 0%, #6aa6cf 60%, #a9cfe6 100%); }
+.sk-2 { background: linear-gradient(180deg, #5f7fa6 0%, #c9a06a 70%, #e7b86f 100%); }
+.sk-3 { background: linear-gradient(180deg, #3a2d58 0%, #9a4a5a 55%, #e2774a 100%); }
+.sk-4 { background: linear-gradient(180deg, #0b1122 0%, #17213b 70%, #24314f 100%); }
+.skydemo svg { display: block; width: 100%; height: auto; }
+.skydemo .now { position: absolute; left: 16px; top: 12px; margin: 0; font-size: .8rem; font-weight: 700; color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.35); }
+.skydemo .now i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--lime); margin-right: 6px; vertical-align: 1px; box-shadow: 0 0 0 3px rgba(200,238,156,.25); }
+.skydemo .arc { fill: none; stroke: rgba(255,255,255,.45); stroke-width: 1.6; stroke-dasharray: 3 6; }
+.skydemo .stars circle { fill: #fff; }
+.skydemo .stars { opacity: 0; transition: opacity 1.4s ease; }
+.skydemo.night .stars { opacity: .85; }
+.skydemo .bead circle { fill: rgba(255,255,255,.08); stroke: rgba(255,255,255,.75); stroke-width: 1.6; transition: fill .4s, stroke .4s; }
+.skydemo .bead path { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity .3s; }
+.skydemo .bead text { fill: #fff; font-size: 9.5px; font-weight: 700; text-anchor: middle; paint-order: stroke; stroke: rgba(0,0,0,.18); stroke-width: 2px; }
+.skydemo .bead.done circle { fill: var(--lime); stroke: var(--lime); }
+.skydemo .bead.done path { opacity: 1; }
+.skydemo .bead.pop circle { animation: beadpop .5s var(--ease); }
+@keyframes beadpop { 40% { r: 11; } }
+.skydemo .disc { fill: #FFD27A; transition: fill 1.2s ease; }
+.skydemo .glow { fill: rgba(255,214,122,.35); transition: fill 1.2s ease; }
+.skydemo .bite { fill: #121a30; transform: translateX(22px); transition: transform 1.4s var(--ease), opacity .6s; opacity: 0; }
+.skydemo.night .disc { fill: #F4F0DC; }
+.skydemo.night .glow { fill: rgba(244,240,220,.18); }
+.skydemo.night .bite { transform: translate(5px, -3px); opacity: 1; }
+@media (max-width: 760px) { .skydemo .bead text { font-size: 12.5px; } .skydemo .now { font-size: .74rem; } }

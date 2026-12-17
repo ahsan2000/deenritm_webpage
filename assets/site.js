@@ -117,6 +117,52 @@
     }));
   }
 
+  // Sky demo: one day in a few seconds. The sun rides the arc, ticks each salah,
+  // and turns into the moon at Maghrib.
+  const sky = document.querySelector('.skydemo');
+  if (sky) {
+    const orb = sky.querySelector('.orb');
+    const beads = [...sky.querySelectorAll('.bead')];
+    const layers = [...sky.querySelectorAll('.sk')];
+    const label = sky.querySelector('.now span');
+    const names = ['Fajr', 'Dhuhr', 'Asr', 'Maghrib', 'Isha'];
+    const at = t => [(1 - t) ** 2 * 14 + 2 * (1 - t) * t * 150 + t * t * 286, (1 - t) ** 2 * 104 - 2 * (1 - t) * t * 14 + t * t * 104];
+    const phase = t => t < 0.2 ? 0 : t < 0.44 ? 1 : t < 0.62 ? 2 : t < 0.78 ? 3 : 4;
+    let shown = -1;
+    const paint = t => {
+      const [x, y] = at(Math.min(t, 0.985));
+      orb.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      const p = phase(t);
+      if (p !== shown) { shown = p; layers.forEach((l, k) => l.classList.toggle('on', k === p)); sky.classList.toggle('night', p === 4); }
+      let current = 0;
+      beads.forEach((b, k) => {
+        const passed = t >= +b.dataset.t;
+        if (passed) current = k;
+        if (passed !== b.classList.contains('done')) {
+          b.classList.toggle('done', passed);
+          if (passed) { b.classList.remove('pop'); void b.getBBox(); b.classList.add('pop'); }
+        }
+      });
+      label.textContent = names[current];
+    };
+    if (reduce) paint(0.32);
+    else {
+      const DAY = 13000, HOLD = 1800;
+      let start = null, raf = 0, visible = false;
+      const frame = now => {
+        if (start === null) start = now;
+        const e = (now - start) % (DAY + HOLD);
+        paint(Math.min(1, e / DAY));
+        raf = visible ? requestAnimationFrame(frame) : 0;
+      };
+      new IntersectionObserver(([en]) => {
+        visible = en.isIntersecting;
+        if (visible && !raf) { start = null; raf = requestAnimationFrame(frame); }
+      }).observe(sky);
+      paint(0);
+    }
+  }
+
   // Pause looping animations in sections nobody is looking at
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('paused', !e.isIntersecting)), { rootMargin: '100px' });
