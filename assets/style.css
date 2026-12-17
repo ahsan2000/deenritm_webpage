@@ -690,3 +690,6 @@ details.faq .a ol { padding-left: 20px; }
 .eq i:nth-child(5) { animation-delay: -.7s; } .eq i:nth-child(6) { animation-delay: -.35s; } .eq i:nth-child(7) { animation-delay: -.9s; }
 @keyframes eq { 0%,100% { transform: scaleY(.25); } 50% { transform: scaleY(.9); } }
 .tile.lav .ayah { color: var(--ink); }
+
+.arcdemo { margin-top: auto; padding-top: 22px; }
+.arcdemo svg { width: 100%; max-width: 340px; height: auto; display: block; }
