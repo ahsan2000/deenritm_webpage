@@ -723,3 +723,15 @@ details.faq .a ol { padding-left: 20px; }
 .skydemo.night .glow { fill: rgba(244,240,220,.18); }
 .skydemo.night .bite { transform: translate(5px, -3px); opacity: 1; }
 @media (max-width: 760px) { .skydemo .bead text { font-size: 12.5px; } .skydemo .now { font-size: .74rem; } }
+
+/* tajweed key + word-by-word demo */
+.tkey { margin-top: auto; padding-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+.tkey span { display: inline-flex; align-items: center; gap: 7px; background: rgba(255,255,255,.05); border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px 5px 8px; font-size: .8rem; color: var(--soft); }
+.tkey i { width: 11px; height: 11px; border-radius: 50%; box-shadow: 0 0 8px currentColor; }
+.wbw { margin-top: auto; padding-top: 22px; font-family: "Amiri Quran", "Noto Naskh Arabic", serif; font-size: 2rem; line-height: 2.2; text-align: center; color: var(--text); }
+.wbw span { padding: 0 4px; border-radius: 10px; animation: wordglow 6.4s infinite; animation-delay: calc(var(--i) * 1.2s); }
+@keyframes wordglow {
+  0%, 2% { color: var(--text); text-shadow: none; background: transparent; }
+  5%, 16% { color: var(--cyan); text-shadow: 0 0 14px rgba(62,198,230,.6); background: rgba(62,198,230,.1); }
+  20%, 100% { color: var(--text); text-shadow: none; background: transparent; }
+}
